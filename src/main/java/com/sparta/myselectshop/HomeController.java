@@ -1,4 +1,4 @@
-package com.sparta.demo;
+package com.sparta.myselectshop;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
