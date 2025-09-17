@@ -38,7 +38,7 @@ public class NaverApiService {
         URI uri = UriComponentsBuilder
                 .fromUriString("https://openapi.naver.com")
                 .path("/v1/search/shop.json")
-                .queryParam("display", 15)
+                .queryParam("display", 10)
                 .queryParam("query", query)
                 .encode()
                 .build()
@@ -54,6 +54,9 @@ public class NaverApiService {
         ResponseEntity<String> responseEntity = restTemplate.exchange(requestEntity, String.class);
 
         log.info("NAVER API Status Code : " + responseEntity.getStatusCode());
+        // 응답 JSON 전체 출력
+        //log.info("NAVER API Header : " + responseEntity.getHeaders());
+        //log.info("NAVER API Response : " + responseEntity.getBody());
 
         return fromJSONtoItems(responseEntity.getBody());
     }
