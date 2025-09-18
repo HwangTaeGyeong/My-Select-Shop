@@ -5,7 +5,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-@Folder
+@Entity
 @Getter
 @Setter
 @NoArgsConstructor
